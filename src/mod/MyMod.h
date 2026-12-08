@@ -6,13 +6,13 @@
 
 #include <pl/Mod.hpp>
 
-namespace clange_me {
+namespace elijah {
 
-class ClangeMeMod {
+class ElijahNativeCore {
   public:
-    static ClangeMeMod &instance();
+    static ElijahNativeCore &instance();
 
-    ClangeMeMod();
+    ElijahNativeCore();
 
     [[nodiscard]] ll::mod::NativeMod &getSelf() const { return mSelf; }
 
@@ -27,4 +27,4 @@ class ClangeMeMod {
     std::optional<pl::config::ConfigFile<ModConfig>> mConfigFile;
 };
 
-} // namespace clange_me
+} // namespace elijah
